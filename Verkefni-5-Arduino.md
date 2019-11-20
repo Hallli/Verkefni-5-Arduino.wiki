@@ -26,10 +26,10 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects: Learn Arduino og
 5.3 Using the Serial Monitor
 * Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
 
-**SVAR: Þetta er bara (e. default) gildið í Arduino. Breytir upp þá kemur meiri straumur**
+**SVAR: Þetta er bara sjálfgefið (e. default) gildið í Arduino. Breytir upp þá kemur meiri straumur, ef þú lækkar þá breytist straumurinn.**
 
 5.4 Photorestistor (Analog Input)
 * Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
 analogWrite(9, map(sensorValue, 0, 1023, 0, 255));
 
-**SVAR: 0 þyðir að það se alltaf slökkt og 255 er alltaf kveikt og inn a milli er hægt **
+**SVAR: 0 þyðir að það se alltaf slökkt og 255 er alltaf kveikt og inn a milli er minni straumur**
